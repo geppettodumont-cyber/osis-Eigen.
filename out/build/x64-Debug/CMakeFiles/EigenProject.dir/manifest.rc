@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "D:/dzc/eigen-5.0.0/EigenProject/out/build/x64-Debug/CMakeFiles/EigenProject.dir/embed.manifest"
